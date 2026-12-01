@@ -1,26 +1,119 @@
-@import "tailwindcss";
+@import "./unbounce.css";
+@import "./form-confirmation.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  height: auto;
+  min-height: 100%;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #3f4144;
+}
+
+main {
+  display: block;
+}
+
+a[href],
+button,
+summary,
+select,
+input[type="button"],
+input[type="checkbox"],
+input[type="file"],
+input[type="radio"],
+input[type="reset"],
+input[type="submit"],
+label {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid #831928;
+  outline-offset: 3px;
+}
+
+.lp-pom-form.has-axis input:focus-visible,
+.lp-pom-form.has-axis select:focus-visible,
+.lp-pom-form.has-axis textarea:focus-visible {
+  outline: 2px solid #831928;
+  outline-offset: 1px;
+  box-shadow: none !important;
+}
+
+.lp-pom-form.has-axis input,
+.lp-pom-form.has-axis select,
+.lp-pom-form.has-axis textarea {
+  box-shadow: none !important;
+  accent-color: #831928;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus,
+select:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #eeeeee inset !important;
+  box-shadow: 0 0 0 1000px #eeeeee inset !important;
+  -webkit-text-fill-color: #3f4144 !important;
+  color: #3f4144 !important;
+  caret-color: #3f4144;
+  background-color: #eeeeee !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+@media (min-width: 601px) and (max-width: 1099px) {
+  #lp-pom-root {
+    width: 1100px !important;
+    min-width: 1100px !important;
+    zoom: calc(100vw / 1100px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+}
+
+.pendaftaran-status {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.embed-container.maps {
+  width: 100%;
+  height: 400px;
+}
+
+.embed-container.maps iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }

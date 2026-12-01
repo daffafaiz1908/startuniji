@@ -1,0 +1,124 @@
+.form-confirmation-dialog {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  color: #000;
+  max-width: min(512px, calc(100vw - 32px));
+  width: 512px;
+}
+
+.form-confirmation-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.form-confirmation-card {
+  position: relative;
+  width: 100%;
+  min-height: 218px;
+  background: #831928;
+  color: #fff;
+  font-family: Montserrat, Arial, sans-serif;
+  box-sizing: border-box;
+  padding: 27px 20px 20px;
+  text-align: center;
+}
+
+.form-confirmation-title,
+.form-confirmation-message {
+  font-family: Montserrat, Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+}
+
+.form-confirmation-title {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  margin-bottom: 19px;
+}
+
+.form-confirmation-message {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  margin-bottom: 16px;
+}
+
+.form-confirmation-message span {
+  font-weight: 400;
+}
+
+.form-confirmation-logo {
+  width: 153px;
+  height: 53px;
+  margin: 0 auto;
+}
+
+.form-confirmation-logo img {
+  display: block;
+  width: 153px;
+  height: 53px;
+  max-width: 100%;
+}
+
+.form-confirmation-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  padding: 0;
+  background: url("/unbounce/lightbox-close@3x.png") center / 30px 30px transparent no-repeat;
+  font-size: 0;
+  cursor: pointer;
+}
+
+.form-confirmation-close:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+@media only screen and (max-width: 260px) {
+  .form-confirmation-card {
+    min-height: 315px;
+    padding-top: 44px;
+  }
+
+  .form-confirmation-title {
+    font-size: 28px;
+  }
+}
+
+.form-confirmation-page {
+  display: block;
+  background: #eeeeee;
+  min-width: 0;
+  width: min(512px, 100%);
+  min-height: 218px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.form-confirmation-page .form-confirmation-card {
+  min-width: 0;
+  width: 100%;
+  min-height: 218px;
+}
+
+.form-confirmation-page .form-confirmation-title {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  margin-top: 27px;
+}
+
+.form-confirmation-page .form-confirmation-message {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+}
